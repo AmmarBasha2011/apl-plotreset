@@ -1,20 +1,20 @@
 {
-  "name": "plotreset",
-  "package": "plotreset",
-  "version": "1.0.0",
-  "title": "مكتبة plotreset — مكتبة plotreset للغة APL للغة APL",
-  "description": "مكتبة plotreset للغة APL. كلمات عربية للغة APL تلف حزمة plotreset.",
-  "entry": "plotreset_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "plotreset"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "plotreset"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-plotreset"
+ "name": "plotreset",
+ "package": "plotreset",
+ "version": "1.0.0",
+ "title": "مكتبة plotreset للغة APL",
+ "description": "مكتبة plotreset للغة APL. كلمات عربية للغة APL تلف حزمة plotreset.",
+ "entry": "plotreset_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "plotreset"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "plotreset"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-plotreset"
 }
